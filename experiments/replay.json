@@ -1,0 +1,7 @@
+{
+  "workflow": "replay",
+  "inputs": {
+    "observations": "example-real-sequence-v1",
+    "model": "example-detector-v1"
+  }
+}

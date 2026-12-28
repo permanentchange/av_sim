@@ -1,0 +1,9 @@
+{
+  "workflow": "real2sim",
+  "inputs": {
+    "recording": "example-clip-001",
+    "calibration": "example-capture-calibration-v1",
+    "poses": "example-poses-v1",
+    "reconstruction": "example-static-short-clip-v1"
+  }
+}

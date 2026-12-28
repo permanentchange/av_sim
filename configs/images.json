@@ -1,0 +1,6 @@
+{
+  "cuda": "nvcr.io/nvidia/cuda:12.8.0-base-ubuntu24.04",
+  "nurec_tools": "nvcr.io/nvidia/nre/nurec-tools-ga:26.10.00",
+  "nurec": "nvcr.io/nvidia/nre/nurec-ga:26.10.00",
+  "isaac": "nvcr.io/nvidia/isaac-sim:6.3.0"
+}

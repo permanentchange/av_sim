@@ -1,0 +1,12 @@
+{
+  "workflow": "sensor_ab",
+  "inputs": {
+    "stage": "example-mesh-scene-v1",
+    "vehicle": "example-vehicle-v1",
+    "motion": "example-ego-and-actors-v1",
+    "sensors_a": "example-baseline-v1",
+    "sensors_b": "example-front-lidar-moved-v1",
+    "model": "example-detector-v1",
+    "evaluation": "example-detection-protocol-v1"
+  }
+}
